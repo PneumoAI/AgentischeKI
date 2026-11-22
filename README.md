@@ -1,1 +1,1 @@
-# AgentischeKI
+# Agentische KI in der Pneumologie
