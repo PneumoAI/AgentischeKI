@@ -1,0 +1,10 @@
+{
+  "name": "pneumo-agentic-demo",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@12.23.0",
+  "scripts": {
+    "dev": "pnpm -r --parallel --filter web --filter slides dev",
+    "build": "pnpm --filter web build --base=${BASE_PATH:-/} && pnpm --filter slides build --base=${BASE_PATH:-/}slides/ --router-mode hash --out ../web/dist/slides"
+  }
+}
