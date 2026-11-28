@@ -1,3 +1,5 @@
+# **Provisorischer Platzhalter !! Wird aktualisiert 2/27 !!**
+
 # Agentische KI in der Pneumologie
 
 Ein Demonstrator mit einer Slidev-Präsentation und vier synthetischen pneumologischen Szenarien. **Keine medizinische Entscheidungsunterstützung:** Ergebnisse müssen durch Fachpersonal überprüft werden. Die Daten und Studien sind fiktiv.
@@ -23,5 +25,3 @@ Das Ergebnis liegt in `apps/web/dist`, einschließlich der Präsentation unter `
 ## Datenschutz und Grenzen
 
 Im Cloud-Modus werden der ausgewählte synthetische Fall und der System-Prompt direkt an den gewählten LLM-Anbieter gesendet. API-Schlüssel werden unverschlüsselt im lokalen Browser-Speicher abgelegt und können dort unter Einstellungen gelöscht werden. Nicht auf gemeinsam genutzten Geräten verwenden; niemals echte Patientendaten oder vertrauliche Informationen eingeben. Die Browser-Unterstützung des jeweiligen Anbieters und dessen Datenschutzbedingungen sind zu beachten. Simulationsergebnisse sind fest vorgegeben und kein Leitlinienabgleich.
-
-Die Komponenten aus der offiziellen shadcn-Registry liegen unter `apps/web/src/components/ui`. Die CopilotKit-Laufzeitintegration ist noch nicht konfiguriert; für tatsächliche Anfragen wird ein passend konfigurierter Runtime-Endpunkt benötigt.
